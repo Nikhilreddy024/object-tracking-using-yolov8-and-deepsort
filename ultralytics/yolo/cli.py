@@ -8,6 +8,8 @@ import hydra
 from ultralytics import hub, yolo
 from ultralytics.yolo.utils import DEFAULT_CONFIG, LOGGER, colorstr
 
+import utils.transport
+import utils.session
 DIR = Path(__file__).parent
 
 
